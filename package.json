@@ -1,0 +1,1 @@
+{"name":"nit-energii-amvera","private":true,"version":"1.0.0","type":"module","scripts":{"start":"node server.mjs","test":"node test.mjs"},"engines":{"node":">=22"}}
